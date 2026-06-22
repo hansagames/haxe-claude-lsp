@@ -1,0 +1,8 @@
+# Generated display args (written into the active project at LSP launch)
+.haxe-claude-lsp.hxml
+
+# Node
+/node_modules/
+
+# OS
+.DS_Store

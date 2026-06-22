@@ -1,0 +1,43 @@
+{
+  "name": "haxe-claude-lsp",
+  "version": "0.1.0",
+  "description": "Haxe language intelligence for Claude (diagnostics, go-to-definition, references, hover) via haxe-language-server.",
+  "author": {
+    "name": "hansagames",
+    "url": "https://github.com/hansagames"
+  },
+  "repository": "https://github.com/hansagames/haxe-claude-lsp",
+  "license": "MIT",
+  "keywords": [
+    "haxe",
+    "lsp",
+    "language-server",
+    "diagnostics"
+  ],
+  "lspServers": {
+    "haxe": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/scripts/haxe-lsp-launch.js"
+      ],
+      "extensionToLanguage": {
+        ".hx": "haxe"
+      },
+      "initializationOptions": {
+        "displayArguments": [
+          ".haxe-claude-lsp.hxml"
+        ],
+        "displayServerConfig": {
+          "path": "haxe",
+          "arguments": [],
+          "env": {}
+        }
+      },
+      "settings": {
+        "haxe": {}
+      },
+      "startupTimeout": 20000,
+      "diagnostics": true
+    }
+  }
+}

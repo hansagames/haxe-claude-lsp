@@ -1,0 +1,17 @@
+{
+  "name": "haxe-tools",
+  "metadata": {
+    "description": "Haxe language tooling for Claude Code."
+  },
+  "owner": {
+    "name": "hansagames",
+    "url": "https://github.com/hansagames"
+  },
+  "plugins": [
+    {
+      "name": "haxe-claude-lsp",
+      "source": "./",
+      "description": "Haxe language intelligence for Claude via haxe-language-server (native LSP)."
+    }
+  ]
+}

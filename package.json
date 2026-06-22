@@ -1,0 +1,11 @@
+{
+  "name": "haxe-claude-lsp",
+  "version": "0.1.0",
+  "description": "Haxe language intelligence for Claude Code (native LSP + on-demand compiler diagnostics).",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "test": "node scripts/test.js",
+    "sync-version": "node scripts/sync-version.js"
+  }
+}

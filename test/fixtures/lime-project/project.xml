@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<project>
+	<!-- Minimal Lime/OpenFL fixture: exercises the project.xml -> `lime display`
+	     -> diagnostics path. src/Main.hx contains one deliberate type error so
+	     the result is deterministic. -->
+	<meta title="LimeFixture" package="com.example.limefixture" version="1.0.0" />
+	<app main="Main" file="LimeFixture" />
+	<source path="src" />
+	<haxelib name="lime" />
+	<window if="html5" />
+</project>
