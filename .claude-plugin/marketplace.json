@@ -1,5 +1,5 @@
 {
-  "name": "haxe-tools",
+  "name": "haxe-claude-lsp",
   "metadata": {
     "description": "Haxe language tooling for Claude Code."
   },

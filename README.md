@@ -45,7 +45,7 @@ From GitHub:
 
 ```
 /plugin marketplace add hansagames/haxe-claude-lsp
-/plugin install haxe-claude-lsp@haxe-tools
+/plugin install haxe-claude-lsp@haxe-claude-lsp
 ```
 
 Or from a local clone, point `marketplace add` at the checkout directory.
